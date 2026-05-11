@@ -1,0 +1,12 @@
+[
+  {"country":"China","lat":35.8617,"lng":104.1954,"population":1444216107},
+  {"country":"India","lat":20.5937,"lng":78.9629,"population":1393409038},
+  {"country":"United States","lat":37.0902,"lng":-95.7129,"population":331893745},
+  {"country":"Indonesia","lat":-0.7893,"lng":113.9213,"population":273523621},
+  {"country":"Pakistan","lat":30.3753,"lng":69.3451,"population":220892331},
+  {"country":"Brazil","lat":-14.2350,"lng":-51.9253,"population":212559409},
+  {"country":"Nigeria","lat":9.0820,"lng":8.6753,"population":206139587},
+  {"country":"Bangladesh","lat":23.6850,"lng":90.3563,"population":164689383},
+  {"country":"Russia","lat":61.5240,"lng":105.3188,"population":145912025},
+  {"country":"Mexico","lat":23.6345,"lng":-102.5528,"population":128932753}
+]

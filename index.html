@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Interactive World Population Map</title>
+  <link rel="stylesheet" href="styles.css" />
+  <!-- Leaflet CSS -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+</head>
+<body>
+  <div class="panel">
+    <h1>World Population Map</h1>
+    <div class="controls">
+      <label>Min population: <span id="minVal">0</span></label>
+      <input id="minPop" type="range" min="0" max="1500000000" step="1000000" value="0">
+      <input id="search" placeholder="Search country..." />
+    </div>
+    <div id="map" class="map"></div>
+    <p class="foot">Click markers to see country population. Data shown from sample dataset.</p>
+  </div>
+
+  <!-- Leaflet JS -->
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
